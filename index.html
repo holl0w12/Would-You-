@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Will You Be My Girlfriend? 💖</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #fcb3b3, #ffeaea);
+      color: #333;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .reason {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      max-width: 600px;
+      margin: 0 auto 30px auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .yes-btn {
+      background-color: #ff5c5c;
+      color: white;
+    }
+
+    .yes-btn:hover {
+      background-color: #ff1c1c;
+    }
+
+    .no-btn {
+      background-color: #ccc;
+      color: #333;
+      position: relative;
+    }
+
+    .footer {
+      margin-top: 40px;
+      color: #888;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 500px) {
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Will You Be My Girlfriend? 🥺❤️</h1>
+
+  <div class="reason">
+    <p>I know this might be sudden... but you're amazing. You're smart, beautiful, kind, and you make me smile in ways I can't describe. So... will you?</p>
+
+    <div class="btn-container">
+      <button class="btn yes-btn" onclick="sayYes()">Yes 💘</button>
+      <button class="btn no-btn" onclick="moveNo(this)">No 😅</button>
+    </div>
+  </div>
+
+  <div class="footer">
+    ❤️ Created by <strong>Saka GG</strong> ❤️
+  </div>
+
+  <script>
+    function sayYes() {
+      alert("Yay! 🥳 You just made my day! Let's make awesome memories together ❤️");
+    }
+
+    function moveNo(btn) {
+      const randomX = Math.floor(Math.random() * 300) - 150;
+      const randomY = Math.floor(Math.random() * 300) - 150;
+      btn.style.transform = `translate(${randomX}px, ${randomY}px)`;
+    }
+  </script>
+
+</body>
+</html>
